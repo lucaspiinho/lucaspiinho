@@ -40,7 +40,7 @@ Aprofundando conhecimentos em:
 
 ## 🚀 Objetivo
 
-Transformar minha experiência técnica em soluções práticas, bem construídas e acessíveis. Busco oportunidades que me desafiem a aplicar conhecimento técnico com criatividade, contribuindo de forma significativa em times de tecnologia.
+Acredito que a melhor forma de crescer é aplicar, aprender e aprimorar, sempre focado em evoluir como desenvolvedor. Quero ganhar reconhecimento pelo meu trabalho, ser visto com respeito e responsabilidade, e crescer até alcançar posições de liderança, ajudando o time e os projetos a evoluírem junto comigo.
 
 ---
 
