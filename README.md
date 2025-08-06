@@ -1,16 +1,62 @@
-## Hi there 👋
+# 👋 Hello, World! Eu sou o Lucas Pinho
 
-<!--
-**lucaspiinho/lucaspiinho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo ao meu GitHub! Aqui começa (ou se fortalece) minha jornada aberta como desenvolvedor, compartilhando aprendizados, projetos e evolução.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 Sobre | About
+
+🎯 **PT:** Analista de Sistemas com +10 anos de experiência em tecnologia, atualmente focado em desenvolvimento e análise de dados.  
+🎯 **EN:** Systems Analyst with 10+ years of experience, now transitioning into development and data analysis.
+
+🧠 Apaixonado e curioso por tecnologia, inovações e por criar soluções que entreguem resultado.
+
+🎓 Ciência da Computação (6º período) – UNA  
+
+📍 **Belo Horizonte, MG**
+
+---
+
+## 🧰 Habilidades Técnicas
+
+- **Linguagens:** JavaScript, Python, Java, C/C++, VB.NET, HTML5, CSS
+- **Frameworks & Ferramentas:** React.js, Bootstrap, Git, GitHub, APIs REST
+- **Banco de Dados & BI:** SQL, Power BI, Excel
+- **Sistemas & Plataformas:** Jira, Active Directory, Citrix, VisionPlus
+- **Metodologias:** SCRUM, ITIL
+- **Idiomas:** PT-br (nativo) · EN (intermediário)
+
+---
+
+## 🌱 Em Desenvolvimento
+
+Aprofundando conhecimentos em:  
+- **Python, HTML, CSS, JavaScript**  
+- **Power BI e análise de dados**  
+- **React & Node.js**  
+- **Apps de produtividade**
+
+---
+
+## 🚀 Objetivo
+
+Transformar minha experiência técnica em soluções práticas, bem construídas e acessíveis. Busco oportunidades que me desafiem a aplicar conhecimento técnico com criatividade, contribuindo de forma significativa em times de tecnologia.
+
+---
+
+## 💼 Experiência
+
+**CSU Digital** – Support Payment Analyst (desde 2022)  
+- Suporte a sistemas de pagamento  
+- Análise de processos e falhas 
+- Dashboards em Power BI
+
+## 📫 Contato
+
+- 📧 lucaspdot_13@hotmail.com  
+- 💼 [LinkedIn](https://www.linkedin.com/in/lucaspiinho/)  
+- 💬 Me chame para conversar sobre código, dados, inovação e propósito!
+
+---
+
+✨ Obrigado por visitar! Esse é apenas o começo | Just the beginning.
